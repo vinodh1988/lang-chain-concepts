@@ -1,0 +1,19 @@
+Acme Support Knowledge Base
+
+Password Reset:
+Users can reset their password by selecting "Forgot Password" on the sign-in page. Password reset links expire in 15 minutes.
+
+Billing:
+Monthly subscriptions renew automatically at the end of each billing cycle. Users can cancel anytime from the Billing page.
+
+Refund Policy:
+A full refund is available within 30 days of purchase if usage is low. After 30 days, only partial refunds may be considered.
+
+Security:
+Users are encouraged to enable two-factor authentication from Account Settings to improve account safety.
+
+Shipping:
+Standard shipping usually takes 3 to 5 business days. Express shipping is typically 1 to 2 business days.
+
+Support:
+Live support is available Monday through Friday from 9 AM to 6 PM local time.

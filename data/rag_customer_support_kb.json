@@ -1,0 +1,82 @@
+[
+  {
+    "page_content": "AtlasCRM refund policy: Self-serve plans can request a refund within 14 days of the initial purchase. Renewals are non-refundable unless there is a documented billing platform error. Enterprise contracts follow negotiated commercial terms.",
+    "metadata": {
+      "title": "Refund Policy",
+      "product": "AtlasCRM",
+      "region": "global",
+      "audience": "all",
+      "doc_type": "policy"
+    }
+  },
+  {
+    "page_content": "AtlasCRM SSO setup: SAML-based SSO is available only on Business and Enterprise plans. Admins must configure an identity provider certificate, ACS URL, and entity ID from the security settings panel.",
+    "metadata": {
+      "title": "SSO Setup Guide",
+      "product": "AtlasCRM",
+      "region": "global",
+      "audience": "admin",
+      "doc_type": "guide"
+    }
+  },
+  {
+    "page_content": "AtlasCRM API rate limits: Starter plan supports 60 requests per minute, Business supports 300 requests per minute, and Enterprise supports custom limits. Clients should implement exponential backoff after HTTP 429 responses.",
+    "metadata": {
+      "title": "API Rate Limits",
+      "product": "AtlasCRM",
+      "region": "global",
+      "audience": "developer",
+      "doc_type": "reference"
+    }
+  },
+  {
+    "page_content": "AtlasCRM data residency: EU workspace data remains stored in Frankfurt. US workspace data remains stored in Oregon. Cross-region migration requires support approval and a scheduled maintenance window.",
+    "metadata": {
+      "title": "Data Residency",
+      "product": "AtlasCRM",
+      "region": "global",
+      "audience": "admin",
+      "doc_type": "policy"
+    }
+  },
+  {
+    "page_content": "NimbusDesk incident response: Severity-1 incidents receive a first human response in 15 minutes for Enterprise and 1 hour for Business. Status updates are posted every 30 minutes until mitigation is complete.",
+    "metadata": {
+      "title": "Incident SLA",
+      "product": "NimbusDesk",
+      "region": "global",
+      "audience": "all",
+      "doc_type": "sla"
+    }
+  },
+  {
+    "page_content": "NimbusDesk ticket retention: Closed tickets remain accessible for 24 months on Pro and 60 months on Enterprise. Customers in regulated industries can request custom retention through legal review.",
+    "metadata": {
+      "title": "Ticket Retention",
+      "product": "NimbusDesk",
+      "region": "global",
+      "audience": "admin",
+      "doc_type": "policy"
+    }
+  },
+  {
+    "page_content": "NimbusDesk email channel troubleshooting: If inbound emails are not creating tickets, verify SPF and DKIM alignment, check the forwarding rule, and confirm the support mailbox has not exceeded provider quota.",
+    "metadata": {
+      "title": "Email Channel Troubleshooting",
+      "product": "NimbusDesk",
+      "region": "global",
+      "audience": "support",
+      "doc_type": "troubleshooting"
+    }
+  },
+  {
+    "page_content": "AtlasCRM quarterly business review workflow: Enterprise customer success managers prepare usage trends, adoption blockers, integration health, executive risks, and renewal signals before each QBR.",
+    "metadata": {
+      "title": "QBR Workflow",
+      "product": "AtlasCRM",
+      "region": "global",
+      "audience": "customer-success",
+      "doc_type": "playbook"
+    }
+  }
+]

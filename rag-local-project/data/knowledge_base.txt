@@ -1,0 +1,16 @@
+Acme Support Knowledge Base
+
+Password Reset:
+If a user forgets their password, they should click the "Forgot Password" link on the login page. A reset email is sent with a 15-minute expiration link.
+
+Refund Policy:
+Customers can request a full refund within 30 days of purchase if the service has not been heavily used. After 30 days, only partial refunds may be offered.
+
+Shipping Timeline:
+Standard shipping takes 3 to 5 business days. Express shipping usually arrives within 1 to 2 business days.
+
+Account Security:
+Enable two-factor authentication from Account Settings. Use an authenticator app for best security.
+
+Support Hours:
+Live chat support is available Monday to Friday, 9 AM to 6 PM local time.

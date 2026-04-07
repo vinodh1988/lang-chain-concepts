@@ -1,0 +1,5 @@
+LangChain is a framework for building applications powered by language models.
+It provides abstractions for prompts, model calls, output parsing, tools, and agents.
+RAG stands for retrieval-augmented generation and combines external knowledge with generation.
+LangGraph extends orchestration with explicit state transitions and graph-based control flow.
+Production systems usually include observability, retries, caching, and evaluation.
